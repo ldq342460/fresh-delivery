@@ -1,0 +1,58 @@
+server:
+  port: 8080
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 20MB
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/fresh_delivery?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+    serialization:
+      write-dates-as-timestamps: false
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+jwt:
+  secret: community-fresh-delivery-secret-key-2024-very-long-secret
+  expiration: 604800000
+
+deepseek:
+  api:
+    key: sk-12a713454b0f48ab95d7e7c1d36dd511
+
+wechat:
+  appid: wxdb4bd6e43e7cc333
+  secret: e4bb5c6d1ea61b3c7bbae1bec07483fc
+
+upload:
+  path: ${user.dir}/uploads/
+
+backup:
+  path: ${user.dir}/backups/
+  db:
+    host: localhost
+    port: 3306
+    name: fresh_delivery
+    username: root
+    password: "123456"
+
+logging:
+  level:
+    com.fresh.delivery: debug

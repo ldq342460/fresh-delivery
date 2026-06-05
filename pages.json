@@ -1,0 +1,418 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "社区生鲜",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/shop/index",
+			"style": {
+				"navigationBarTitleText": "商家店铺",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/category/category",
+			"style": {
+				"navigationBarTitleText": "商品分类",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/cart/cart",
+			"style": {
+				"navigationBarTitleText": "购物车",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/order/order",
+			"style": {
+				"navigationBarTitleText": "我的订单",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/profile/profile",
+			"style": {
+				"navigationBarTitleText": "个人中心",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/product/detail",
+			"style": {
+				"navigationBarTitleText": "商品详情",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/product/reviews",
+			"style": {
+				"navigationBarTitleText": "全部评价",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/order/confirm",
+			"style": {
+				"navigationBarTitleText": "确认订单",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/order/pay",
+			"style": {
+				"navigationBarTitleText": "支付",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/search/search",
+			"style": {
+				"navigationBarTitleText": "搜索",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/address/list",
+			"style": {
+				"navigationBarTitleText": "收货地址",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/address/edit",
+			"style": {
+				"navigationBarTitleText": "编辑地址",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/favorite/favorite",
+			"style": {
+				"navigationBarTitleText": "我的收藏",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/coupon/list",
+			"style": {
+				"navigationBarTitleText": "我的优惠券",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/order/detail",
+			"style": {
+				"navigationBarTitleText": "订单详情",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/order/review",
+			"style": {
+				"navigationBarTitleText": "评价订单",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/profile/edit",
+			"style": {
+				"navigationBarTitleText": "编辑资料",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/service/chat",
+			"style": {
+				"navigationBarTitleText": "在线客服",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/merchant/home/index",
+			"style": {
+				"navigationBarTitleText": "商户中心",
+				"navigationBarBackgroundColor": "#FF6B35",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/merchant/products/index",
+			"style": {
+				"navigationBarTitleText": "商品管理",
+				"navigationBarBackgroundColor": "#FF6B35",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/merchant/stocktake/index",
+			"style": {
+				"navigationBarTitleText": "库存盘点",
+				"navigationBarBackgroundColor": "#FF6B35",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/chat/room",
+			"style": {
+				"navigationBarTitleText": "聊天",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/chat/list",
+			"style": {
+				"navigationBarTitleText": "消息",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/merchant/reviews/index",
+			"style": {
+				"navigationBarTitleText": "评价管理",
+				"navigationBarBackgroundColor": "#4CAF50",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/merchant/orders/index",
+			"style": {
+				"navigationBarTitleText": "订单管理",
+				"navigationBarBackgroundColor": "#FF6B35",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/merchant/orders/detail",
+			"style": {
+				"navigationBarTitleText": "订单详情",
+				"navigationBarBackgroundColor": "#FF6B35",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/merchant/coupons/index",
+			"style": {
+				"navigationBarTitleText": "优惠券管理",
+				"navigationBarBackgroundColor": "#FF6B35",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/rider/home/index",
+			"style": {
+				"navigationBarTitleText": "骑手中心",
+				"navigationBarBackgroundColor": "#2196F3",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/rider/task/index",
+			"style": {
+				"navigationBarTitleText": "配送任务",
+				"navigationBarBackgroundColor": "#2196F3",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/rider/order/detail",
+			"style": {
+				"navigationBarTitleText": "订单详情",
+				"navigationBarBackgroundColor": "#2196F3",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/merchant/promotions/index",
+			"style": {
+				"navigationBarTitleText": "促销活动",
+				"navigationBarBackgroundColor": "#FF6B35",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/merchant/account/index",
+			"style": {
+				"navigationBarTitleText": "账号设置",
+				"navigationBarBackgroundColor": "#FF6B35",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/admin/login/index",
+			"style": {
+				"navigationBarTitleText": "管理员登录",
+				"navigationBarBackgroundColor": "#1976D2",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/admin/home/index",
+			"style": {
+				"navigationBarTitleText": "平台管理中心",
+				"navigationBarBackgroundColor": "#1976D2",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/admin/users/index",
+			"style": {
+				"navigationBarTitleText": "用户管理",
+				"navigationBarBackgroundColor": "#1976D2",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/admin/merchants/index",
+			"style": {
+				"navigationBarTitleText": "商户管理",
+				"navigationBarBackgroundColor": "#1976D2",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/admin/riders/index",
+			"style": {
+				"navigationBarTitleText": "骑手管理",
+				"navigationBarBackgroundColor": "#1976D2",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/admin/categories/index",
+			"style": {
+				"navigationBarTitleText": "分类与轮播图管理",
+				"navigationBarBackgroundColor": "#1976D2",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/admin/logs/index",
+			"style": {
+				"navigationBarTitleText": "操作日志",
+				"navigationBarBackgroundColor": "#1976D2",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/admin/config/index",
+			"style": {
+				"navigationBarTitleText": "系统参数配置",
+				"navigationBarBackgroundColor": "#1976D2",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/admin/orders/index",
+			"style": {
+				"navigationBarTitleText": "订单管理",
+				"navigationBarBackgroundColor": "#1976D2",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/admin/products/index",
+			"style": {
+				"navigationBarTitleText": "商品总览",
+				"navigationBarBackgroundColor": "#1976D2",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/ai-menu/index",
+			"style": {
+				"navigationBarTitleText": "AI 食材推荐",
+				"navigationBarBackgroundColor": "#764ba2",
+				"navigationBarTextStyle": "white"
+			}
+		},
+		{
+			"path": "pages/map-nav/index",
+			"style": {
+				"navigationBarTitleText": "导航",
+				"navigationBarBackgroundColor": "#1a1a1a",
+				"navigationBarTextStyle": "white"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "社区生鲜",
+		"navigationBarBackgroundColor": "#4CAF50",
+		"backgroundColor": "#F5F5F5"
+	},
+	"tabBar": {
+		"color": "#999999",
+		"selectedColor": "#4CAF50",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"text": "首页",
+				"iconPath": "static/tabbar/home.png",
+				"selectedIconPath": "static/tabbar/home_active.png"
+			},
+			{
+				"pagePath": "pages/category/category",
+				"text": "分类",
+				"iconPath": "static/tabbar/category.png",
+				"selectedIconPath": "static/tabbar/category_active.png"
+			},
+			{
+				"pagePath": "pages/cart/cart",
+				"text": "购物车",
+				"iconPath": "static/tabbar/cart.png",
+				"selectedIconPath": "static/tabbar/cart_active.png"
+			},
+			{
+				"pagePath": "pages/profile/profile",
+				"text": "我的",
+				"iconPath": "static/tabbar/profile.png",
+				"selectedIconPath": "static/tabbar/profile_active.png"
+			}
+		]
+	},
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"^smart-image$": "@/components/smart-image/smart-image.vue",
+			"^empty-state$": "@/components/empty-state/empty-state.vue"
+		}
+	}
+}

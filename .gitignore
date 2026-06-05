@@ -1,0 +1,30 @@
+# ===== 前端（UniApp/Node）=====
+node_modules/
+dist/
+unpackage/
+.hbuilderx/
+*.log
+npm-debug.log*
+
+# ===== 后端（Maven/Spring Boot）=====
+backend/target/
+backend/.mvn/
+backend/*.iml
+backend/.idea/
+*.class
+*.jar
+*.war
+
+# ===== 数据库敏感文件 =====
+backend/sql/*.bak
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== IDE =====
+.idea/
+*.iml
+.vscode/
+*.swp
